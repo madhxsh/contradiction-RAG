@@ -1,0 +1,17 @@
+services:
+  rag:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      RAG_IMAGE_MODEL: ${RAG_IMAGE_MODEL:-stabilityai/sd-turbo}
+      GRADIO_SERVER_NAME: 0.0.0.0
+      GRADIO_SERVER_PORT: 7860
+    volumes:
+      - rag_memory:/app/memory/vector_store
+      - rag_images:/app/generated_images
+
+volumes:
+  rag_memory:
+  rag_images:

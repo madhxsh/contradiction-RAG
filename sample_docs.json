@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pricing_v3",
+    "title": "Pricing Policy v3",
+    "source": "official pricing",
+    "date": "2025-06-01",
+    "reliability": 0.95,
+    "text": "The Pro plan costs $25 per month. Annual Pro subscriptions cost $240 per year."
+  },
+  {
+    "id": "pricing_legacy",
+    "title": "Legacy Pricing Guide",
+    "source": "old support guide",
+    "date": "2023-03-15",
+    "reliability": 0.55,
+    "text": "The Pro plan costs $30 per month. Refund requests are available within 14 days."
+  },
+  {
+    "id": "refund_policy",
+    "title": "Refund Policy",
+    "source": "official billing",
+    "date": "2025-05-20",
+    "reliability": 0.95,
+    "text": "Refund requests are available within 30 days of purchase."
+  },
+  {
+    "id": "retention_policy",
+    "title": "Data Retention Policy",
+    "source": "official security docs",
+    "date": "2025-06-10",
+    "reliability": 0.98,
+    "text": "Deleted files are kept in the recycle bin for 30 days."
+  },
+  {
+    "id": "retention_legacy",
+    "title": "Legacy Retention Guide",
+    "source": "community guide",
+    "date": "2022-11-01",
+    "reliability": 0.4,
+    "text": "Deleted files are kept for 90 days."
+  },
+  {
+    "id": "compliance",
+    "title": "Compliance Statement",
+    "source": "official compliance",
+    "date": "2025-07-01",
+    "reliability": 0.99,
+    "text": "AcmeCloud is SOC 2 certified."
+  },
+  {
+    "id": "forum_compliance",
+    "title": "Support Forum",
+    "source": "user forum",
+    "date": "2024-02-15",
+    "reliability": 0.35,
+    "text": "AcmeCloud is not SOC 2 certified."
+  },
+  {
+    "id": "security",
+    "title": "Security FAQ",
+    "source": "official security docs",
+    "date": "2025-08-01",
+    "reliability": 0.99,
+    "text": "Data is encrypted at rest and in transit."
+  },
+  {
+    "id": "security_old",
+    "title": "Old Security FAQ",
+    "source": "archive",
+    "date": "2021-01-10",
+    "reliability": 0.3,
+    "text": "Data is not encrypted at rest."
+  }
+]

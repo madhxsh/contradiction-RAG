@@ -1,0 +1,7 @@
+# Optional dependencies for local text-to-image generation.
+# Install the CUDA-enabled PyTorch wheel separately first when using an NVIDIA GPU.
+torch>=2.4
+diffusers>=0.32
+transformers>=5.0
+accelerate>=1.1
+safetensors>=0.4
